@@ -114,6 +114,7 @@ Cerro Gordo County-$580,000
 
 Johnson County-$550,000
 
+
 **Question 3**
 
 Table 1. Observed and Expected County Frequencies
@@ -158,4 +159,7 @@ The scatter plot and line of best fit were used to determine whether counties wi
 
 **References/Source files**:
 State of Iowa - State of Iowa Forfeiture Cases 
+https://catalog.data.gov/dataset/state-of-iowa-forfeiture-cases
+from_hint=eyJzb3J0IjoicmVsZXZhbmNlIiwicSI6Im1vbmV5Iiwic3BhdGlhbF9maWx0ZXIiOiIiLCJoYXNfZG93bmxvYWQiOiJ0cnVlIn0%3D
+
  https://catalog.data.gov/dataset/state-of-iowa-forfeiture-cases from_hint=eyJzb3J0IjoicmVsZXZhbmNlIiwicSI6Im1vbmV5Iiwic3BhdGlhbF9maWx0ZXIiOiIiLCJoYXNfZG93bmxvYWQiOiJ0cnVlIn0%3D
