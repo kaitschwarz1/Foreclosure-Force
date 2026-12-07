@@ -156,6 +156,8 @@ The scatter plot and line of best fit were used to determine whether counties wi
 
 **Conclusions**:
 
+Throughout this project, we were able to identify several interesting patterns in Iowa’s forfeiture data. We found that the total amount of money forfeited fluctuated between 2017 and 2026, reaching its highest point of approximately $2.46 million in 2022 and its lowest point of $1.33 million in 2025. However, there was no consistent upward or downward trend over the years. When comparing counties, we found that Polk, Scott, and Black Hawk counties had the highest total forfeiture amounts, showing that a large portion of forfeited money was concentrated within a few counties. Contrary to our initial expectations, counties with more forfeiture cases did not necessarily have higher average forfeiture amounts per case. This was supported by our nearly horizontal line of best fit, an R² value close to zero, and a chi-squared test that produced a p-value of 0.0881. Since the p-value was greater than our significance level of 0.05, we failed to reject the null hypothesis. Overall, we concluded that while clear differences exist between counties and years, the number of forfeiture cases alone is not a reliable predictor of average forfeiture amounts. Further research into county populations, crime rates, types of forfeiture cases, and law enforcement activity could help us better understand what contributes to these differences. This project demonstrated the importance of using data analysis and statistical testing to support conclusions rather than relying solely on initial assumptions.
+
 
 **References/Source files**:
 State of Iowa - State of Iowa Forfeiture Cases 
