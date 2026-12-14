@@ -158,6 +158,22 @@ The scatter plot and line of best fit were used to determine whether counties wi
 
 Throughout this project, we were able to identify several interesting patterns in Iowa’s forfeiture data. We found that the total amount of money forfeited fluctuated between 2017 and 2026, reaching its highest point of approximately $2.46 million in 2022 and its lowest point of $1.33 million in 2025. However, there was no consistent upward or downward trend over the years. When comparing counties, we found that Polk, Scott, and Black Hawk counties had the highest total forfeiture amounts, showing that a large portion of forfeited money was concentrated within a few counties. Contrary to our initial expectations, counties with more forfeiture cases did not necessarily have higher average forfeiture amounts per case. This was supported by our nearly horizontal line of best fit, an R² value close to zero, and a chi-squared test that produced a p-value of 0.0881. Since the p-value was greater than our significance level of 0.05, we failed to reject the null hypothesis. Overall, we concluded that while clear differences exist between counties and years, the number of forfeiture cases alone is not a reliable predictor of average forfeiture amounts. Further research into county populations, crime rates, types of forfeiture cases, and law enforcement activity could help us better understand what contributes to these differences. This project demonstrated the importance of using data analysis and statistical testing to support conclusions rather than relying solely on initial assumptions.
 
+**Individual Reflections**
+
+Hayden 
+
+Writing the code was a great way to understand the course material, where in this project we were able to demonstrate our understanding of the course material. The most surprising thing to me was actually how easy it was to make and work in our own Github. I learned new ways of analyzing data to proper answer questions. If I were to redo the project again, I would develop more questions we could answer. 
+At the end of the semester I feel more confident writing code. The amount of assignments in this class strengthened my desire to not procrastinate my work 
+
+Kait
+
+I was surprised that counties with more forfeiture cases did not necessarily have higher average forfeiture amounts. I learned the importance of organizing data, selecting appropriate statistical tests, and using graphs to communicate results. If I were to complete this assignment again, I would explore the dataset earlier and test smaller sections of code throughout the process. Compared to the beginning of the semester, I feel more confident writing code, troubleshooting errors, and applying Python to real-world engineering problems. My study and work habits have improved through better organization, patience, and problem-solving, although I could still improve my time management. The lectures, labs, and smaller assignments helped prepare me for this project, but additional examples of selecting statistical tests and combining coding concepts would be beneficial.
+
+Ethan 
+
+While working on this assignment, I learned how to use Python, Pandas, and Matplotlib to analyze real-world data and create graphs. After completing question 2 of our assignment, how do the average amounts of money forfeited differ between counties in Iowa? I saw that there was a strong concentration of forfeiture amounts in Polk, Scott and Black Hawk county. After finding this out, i conducted research into why this is. The main reasons that they have such high forfeiture rates is because they are major transit corridors, concentrated urban populations, and active multi-agency drug task forces.  In these counties they sit along heavily patrolled interstate trafficking routes, close to urban hubs which create higher crime rates, they have their own specialized, multi-agency narcotics units that rely on seized assets to fund operations and equipment. And under Iowa law, agencies keep 100% of forfeited proceeds, and owners of seized property under $5,000 must formally contest the seizure in court which can make the process of recovery hard for citizens
+
+
 
 **References/Source files**:
 State of Iowa - State of Iowa Forfeiture Cases 
