@@ -12,7 +12,9 @@ https://docs.google.com/presentation/d/1MKOzBW_7sCXVwDs871Cu11rxVTnHlLJYgIUw2Evt
 
 **Video Demo**
 https://drive.google.com/file/d/1QyhVTzk4XAnAZhJZLfA4QGmDB9xGXqaQ/view?usp=sharing
-  
+
+**Project Proposal**
+https://docs.google.com/document/d/18_BWX24JdYrhhI-huX25nW3uSTNq8IB9FG19_bZcRe4/edit?usp=sharing
 
 **Objective and Motivation**: 
 
