@@ -7,6 +7,8 @@
 
 **Names of the Contributors**: Kaitlyn Schwarz, Hayden Baseri, and Ethan Futral
 
+**Slide Deck**
+https://docs.google.com/presentation/d/1MKOzBW_7sCXVwDs871Cu11rxVTnHlLJYgIUw2Evt7qA/edit?usp=sharing
 
 **Objective and Motivation**: 
 
