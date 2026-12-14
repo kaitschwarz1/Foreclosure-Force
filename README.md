@@ -10,6 +10,10 @@
 **Slide Deck**
 https://docs.google.com/presentation/d/1MKOzBW_7sCXVwDs871Cu11rxVTnHlLJYgIUw2Evt7qA/edit?usp=sharing
 
+**Video Demo**
+https://drive.google.com/file/d/1QyhVTzk4XAnAZhJZLfA4QGmDB9xGXqaQ/view?usp=sharing
+  
+
 **Objective and Motivation**: 
 
  Our data we will be using for this project was published by the Office of the Attorney General and collected from different law enforcement agencies and courts in Iowa. It contains 5,000 cases of forfeitures collected from Iowa, the data set includes the agency involved, county, case number, and forfeited assets and more. This data was collected to track asset forfeiture cases in Iowa, and for different counties to compare their cases amounts. It provides a record of money, vehicles, and real estate forfeited, along with their individual case details. Our motivation is to use this information to investigate how forfeiture amounts have changed over time, how they differ between counties, and more. The most useful data from this data set is the fiscal year opened/closed, county name, case ID, and total money forfeited.
